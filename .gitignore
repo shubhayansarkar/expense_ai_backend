@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+data/expenses.csv
+data/known_entities.json
+data/users/
